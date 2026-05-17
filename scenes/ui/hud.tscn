@@ -1,0 +1,90 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/ui/hud.gd" id="1"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="ScorePanel" type="PanelContainer" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -80.0
+offset_top = 4.0
+offset_right = 80.0
+offset_bottom = 56.0
+
+[node name="VBox" type="VBoxContainer" parent="ScorePanel"]
+
+[node name="ScoreLabel" type="Label" parent="ScorePanel/VBox"]
+text = "0 - 0"
+horizontal_alignment = 1
+
+[node name="InningLabel" type="Label" parent="ScorePanel/VBox"]
+text = "Top 1"
+horizontal_alignment = 1
+
+[node name="CountLabel" type="Label" parent="ScorePanel/VBox"]
+text = "0-0"
+horizontal_alignment = 1
+
+[node name="OutsLabel" type="Label" parent="ScorePanel/VBox"]
+text = "0 OUTS"
+horizontal_alignment = 1
+
+[node name="PlayerPanel" type="PanelContainer" parent="."]
+anchors_preset = 4
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 4.0
+offset_top = -54.0
+offset_right = 164.0
+offset_bottom = -4.0
+
+[node name="VBox" type="VBoxContainer" parent="PlayerPanel"]
+
+[node name="LevelLabel" type="Label" parent="PlayerPanel/VBox"]
+text = "Lv.1"
+
+[node name="XPBar" type="ProgressBar" parent="PlayerPanel/VBox"]
+custom_minimum_size = Vector2(144, 8)
+
+[node name="StaminaBar" type="ProgressBar" parent="PlayerPanel/VBox"]
+custom_minimum_size = Vector2(144, 8)
+value = 100.0
+
+[node name="AbilityPanel" type="HBoxContainer" parent="."]
+anchors_preset = 8
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -80.0
+offset_top = -54.0
+offset_right = -4.0
+offset_bottom = -4.0
+
+[node name="Ability1" type="TextureRect" parent="AbilityPanel"]
+custom_minimum_size = Vector2(36, 36)
+
+[node name="Ability2" type="TextureRect" parent="AbilityPanel"]
+custom_minimum_size = Vector2(36, 36)
+
+[node name="NotificationLabel" type="Label" parent="."]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -100.0
+offset_top = 60.0
+offset_right = 100.0
+offset_bottom = 76.0
+text = ""
+horizontal_alignment = 1
+
+[node name="BaseIndicator" type="Control" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+offset_left = -64.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = 64.0
