@@ -1,0 +1,71 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scripts/world/overworld_controller.gd" id="1"]
+
+[node name="Overworld" type="Node2D"]
+script = ExtResource("1")
+
+[node name="WorldMap" type="Node2D" parent="."]
+
+[node name="TileMap" type="TileMap" parent="WorldMap"]
+format = 2
+
+[node name="Locations" type="Node2D" parent="."]
+
+[node name="TownSquare" type="Area2D" parent="Locations"]
+position = Vector2(120, 135)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Locations/TownSquare"]
+
+[node name="Label" type="Label" parent="Locations/TownSquare"]
+offset_left = -30.0
+offset_top = 10.0
+offset_right = 30.0
+offset_bottom = 24.0
+text = "Town Square"
+horizontal_alignment = 1
+
+[node name="Stadium" type="Area2D" parent="Locations"]
+position = Vector2(320, 80)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Locations/Stadium"]
+
+[node name="Label" type="Label" parent="Locations/Stadium"]
+offset_left = -30.0
+offset_top = 10.0
+offset_right = 30.0
+offset_bottom = 24.0
+text = "Arena"
+horizontal_alignment = 1
+
+[node name="Player" type="CharacterBody2D" parent="."]
+position = Vector2(120, 135)
+
+[node name="Sprite2D" type="Sprite2D" parent="Player"]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Player"]
+
+[node name="Camera2D" type="Camera2D" parent="Player"]
+enabled = true
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="WeekLabel" type="Label" parent="HUD"]
+anchors_preset = 1
+anchor_right = 0.0
+offset_left = 4.0
+offset_top = 4.0
+offset_right = 120.0
+offset_bottom = 18.0
+text = "Week 1 / 20"
+
+[node name="GoldLabel" type="Label" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -80.0
+offset_top = 4.0
+offset_right = -4.0
+offset_bottom = 18.0
+text = "50g"
+horizontal_alignment = 2
